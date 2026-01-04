@@ -1,0 +1,21 @@
+{
+  "name": "skillflow-electron",
+  "version": "1.0.0",
+  "description": "SKILLFLOW - Desktop Application",
+  "main": "src/main.js",
+  "author": "SKILLFLOW",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  }
+}
